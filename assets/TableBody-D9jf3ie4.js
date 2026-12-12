@@ -1,0 +1,1 @@
+import{D as e,I as t,j as n,k as r,o as i}from"./index-DofKxayn.js";var a=t(),o=`TableBody`,s=`Platform UI table body grouping data rows.`;function c(){return(0,a.jsx)(n,{children:(0,a.jsxs)(r,{children:[(0,a.jsx)(i,{children:(0,a.jsx)(e,{children:`First row`})}),(0,a.jsx)(i,{children:(0,a.jsx)(e,{children:`Second row`})})]})})}export{c as default,s as description,o as title};

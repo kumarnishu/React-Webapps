@@ -1,0 +1,1 @@
+import{D as e,I as t,j as n,k as r,o as i}from"./index-DofKxayn.js";var a=t(),o=`TableRow`,s=`Platform UI table row with hover and selection support.`;function c(){return(0,a.jsx)(n,{hoverable:!0,children:(0,a.jsx)(r,{children:(0,a.jsx)(i,{hover:!0,children:(0,a.jsx)(e,{children:`Hover this row`})})})})}export{c as default,s as description,o as title};

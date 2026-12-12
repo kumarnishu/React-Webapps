@@ -1,0 +1,1 @@
+import{I as e,c as t,d as n,s as r}from"./index-DofKxayn.js";var i=e(),a=`Divider`,o=`Platform UI divider for separating related content.`;function s(){return(0,i.jsxs)(n,{spacing:2,children:[(0,i.jsx)(r,{children:`First section`}),(0,i.jsx)(t,{}),(0,i.jsx)(r,{children:`Second section`})]})}export{s as default,o as description,a as title};

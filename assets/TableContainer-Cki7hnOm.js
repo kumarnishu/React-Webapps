@@ -1,0 +1,1 @@
+import{D as e,I as t,_ as n,j as r,k as i,o as a}from"./index-DofKxayn.js";var o=t(),s=`TableContainer`,c=`Platform UI container adding horizontal scrolling around a table.`;function l(){return(0,o.jsx)(n,{children:(0,o.jsx)(r,{children:(0,o.jsx)(i,{children:(0,o.jsx)(a,{children:(0,o.jsx)(e,{children:`Contained table`})})})})})}export{l as default,c as description,s as title};
