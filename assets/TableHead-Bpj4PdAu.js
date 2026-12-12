@@ -1,0 +1,1 @@
+import{D as e,I as t,T as n,j as r,o as i}from"./index-DofKxayn.js";var a=t(),o=`TableHead`,s=`Platform UI table header grouping column headings.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsx)(n,{children:(0,a.jsxs)(i,{children:[(0,a.jsx)(e,{children:`Component`}),(0,a.jsx)(e,{children:`Status`})]})})})}export{c as default,s as description,o as title};
