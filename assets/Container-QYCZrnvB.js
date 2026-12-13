@@ -1,0 +1,1 @@
+import{X as e,ft as t,vt as n}from"./index-DLeWxvhL.js";var r=n(),i=`Container`,a=`Responsive Platform UI container with platform surface props.`;function o(){return(0,r.jsx)(t,{maxWidth:`sm`,variant:`outline`,sx:{py:2},children:(0,r.jsx)(e,{children:`Centered responsive content`})})}export{o as default,a as description,i as title};

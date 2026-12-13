@@ -1,0 +1,1 @@
+import{X as e,rt as t,vt as n,w as r}from"./index-DLeWxvhL.js";var i=n(),a=`Divider`,o=`Platform UI divider for separating related content.`;function s(){return(0,i.jsxs)(t,{spacing:2,children:[(0,i.jsx)(e,{children:`First section`}),(0,i.jsx)(r,{}),(0,i.jsx)(e,{children:`Second section`})]})}export{s as default,o as description,a as title};
