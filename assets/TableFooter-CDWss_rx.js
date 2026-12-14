@@ -1,0 +1,1 @@
+import{a as e,ht as t,j as n,pt as r,vt as i}from"./index-ZI6_T8Ix.js";var a=i(),o=`TableFooter`,s=`Platform UI table footer grouping summary rows.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsx)(t,{children:(0,a.jsx)(n,{children:(0,a.jsx)(e,{colSpan:2,children:`Total: 2 components`})})})})}export{c as default,s as description,o as title};

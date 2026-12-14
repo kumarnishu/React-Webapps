@@ -1,0 +1,1 @@
+import{ft as e,q as t,vt as n}from"./index-ZI6_T8Ix.js";var r=n(),i=`Container`,a=`Responsive Platform UI container with platform surface props.`;function o(){return(0,r.jsx)(e,{maxWidth:`sm`,variant:`outline`,sx:{py:2},children:(0,r.jsx)(t,{children:`Centered responsive content`})})}export{o as default,a as description,i as title};

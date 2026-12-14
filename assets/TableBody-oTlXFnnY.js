@@ -1,0 +1,1 @@
+import{a as e,gt as t,j as n,pt as r,vt as i}from"./index-ZI6_T8Ix.js";var a=i(),o=`TableBody`,s=`Platform UI table body grouping data rows.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsxs)(t,{children:[(0,a.jsx)(n,{children:(0,a.jsx)(e,{children:`First row`})}),(0,a.jsx)(n,{children:(0,a.jsx)(e,{children:`Second row`})})]})})}export{c as default,s as description,o as title};
