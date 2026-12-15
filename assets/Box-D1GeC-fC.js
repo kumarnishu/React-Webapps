@@ -1,1 +1,0 @@
-import{I as e,u as t}from"./index-DofKxayn.js";var n=e(),r=`Box`,i=`Platform UI Box with platform tone, surface variant, and fullWidth props.`;function a(){return(0,n.jsx)(t,{tone:`primary`,variant:`outline`,sx:{p:2,borderRadius:2},children:`Themed Box surface`})}export{a as default,i as description,r as title};

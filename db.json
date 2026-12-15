@@ -1,0 +1,589 @@
+{
+  "employees": [
+    {
+      "id": 1001,
+      "name": "Avery Chen2",
+      "email": "avery.chen@example.com",
+      "team": "platform",
+      "status": "active",
+      "revenue": 8420
+    },
+    {
+      "id": 1002,
+      "name": "Maya Patel",
+      "email": "maya.patel@example.com",
+      "team": "design",
+      "status": "active",
+      "revenue": 5579
+    },
+    {
+      "id": 1003,
+      "name": "Noah Kim",
+      "email": "noah.kim@example.com",
+      "team": "operations",
+      "status": "review",
+      "revenue": 6958
+    },
+    {
+      "id": 1004,
+      "name": "Sofia Garcia",
+      "email": "sofia.garcia@example.com",
+      "team": "platform",
+      "status": "on-leave",
+      "revenue": 8837
+    },
+    {
+      "id": 1005,
+      "name": "Leo Martin",
+      "email": "leo.martin@example.com",
+      "team": "design",
+      "status": "active",
+      "revenue": 9716
+    }
+  ],
+  "workbench": {
+    "title": "Employee workspace",
+    "description": "This Sheet, its columns, and its editor options are described by the JSON Server response.",
+    "components": [
+      {
+        "id": "employee-sheet",
+        "name": "Sheet",
+        "type": "DataGrid",
+        "dataSource": "employees",
+        "columns": [
+          {
+            "field": "id",
+            "headerName": "ID",
+            "width": 90
+          },
+          {
+            "field": "name",
+            "headerName": "Name",
+            "width": 180,
+            "dataType": "string",
+            "editable": true,
+            "editor": {
+              "type": "text"
+            },
+            "validation": {
+              "required": true,
+              "minLength": 2
+            }
+          },
+          {
+            "field": "email",
+            "headerName": "Email",
+            "width": 230,
+            "dataType": "string",
+            "editable": true,
+            "editor": {
+              "type": "text"
+            },
+            "validation": {
+              "required": true
+            }
+          },
+          {
+            "field": "team",
+            "headerName": "Team",
+            "width": 145,
+            "dataType": "select",
+            "editable": true,
+            "editor": {
+              "type": "select",
+              "options": [
+                {
+                  "label": "Platform",
+                  "value": "platform"
+                },
+                {
+                  "label": "Design",
+                  "value": "design"
+                },
+                {
+                  "label": "Operations",
+                  "value": "operations"
+                }
+              ]
+            }
+          },
+          {
+            "field": "status",
+            "headerName": "Status",
+            "width": 140,
+            "dataType": "select",
+            "editable": true,
+            "editor": {
+              "type": "select",
+              "options": [
+                {
+                  "label": "Active",
+                  "value": "active"
+                },
+                {
+                  "label": "Review",
+                  "value": "review"
+                },
+                {
+                  "label": "On leave",
+                  "value": "on-leave"
+                }
+              ]
+            }
+          },
+          {
+            "field": "revenue",
+            "headerName": "Revenue",
+            "width": 135,
+            "dataType": "currency",
+            "editable": true,
+            "editor": {
+              "type": "number"
+            },
+            "validation": {
+              "min": 0
+            }
+          }
+        ],
+        "options": {
+          "searchable": true,
+          "sortable": true,
+          "columnFiltering": true,
+          "selection": true,
+          "grouping": true,
+          "pinning": true,
+          "pagination": {
+            "pageSize": 5,
+            "pageSizes": [
+              5,
+              10,
+              25
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "workbooks": [
+    {
+      "ownerUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "name": "Team workspace",
+      "createdByUserId": "demo-user",
+      "id": "workbook-demo",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "id": "c8b1ed57-da28-470f-9dde-542e4bfb43a0",
+      "name": "Workbook 2",
+      "ownerUserId": "demo-user",
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:10:28.856Z",
+      "updatedAtUtc": "2026-12-15T09:10:28.856Z"
+    }
+  ],
+  "forms": [
+    {
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "id": "form-team",
+      "name": "Team member details",
+      "fields": [
+        {
+          "editable": true,
+          "key": "name",
+          "label": "Name",
+          "width": 180,
+          "required": true,
+          "type": "text",
+          "id": "field-name"
+        },
+        {
+          "editable": true,
+          "key": "email",
+          "label": "Email",
+          "width": 230,
+          "required": true,
+          "type": "text",
+          "id": "field-email"
+        },
+        {
+          "id": "field-team",
+          "editable": true,
+          "key": "team",
+          "label": "Team",
+          "width": 145,
+          "required": false,
+          "globalDropdownId": "dropdown-teams",
+          "type": "select"
+        },
+        {
+          "id": "field-status",
+          "editable": true,
+          "key": "status",
+          "label": "Status",
+          "width": 140,
+          "required": false,
+          "globalDropdownId": "dropdown-status",
+          "type": "select"
+        },
+        {
+          "editable": true,
+          "key": "revenue",
+          "label": "Revenue",
+          "width": 135,
+          "required": false,
+          "type": "number",
+          "id": "field-revenue"
+        }
+      ],
+      "version": 1,
+      "createdByUserId": "demo-user",
+      "workbookId": "workbook-demo",
+      "updatedByUserId": "demo-user",
+      "description": "Define the fields used to collect and display team records."
+    },
+    {
+      "id": "8fffe217-b41e-4ebf-a0aa-4b92df3ec7e4",
+      "workbookId": "workbook-demo",
+      "name": "Form 2",
+      "description": "Build a form schema to define this sheet’s columns.",
+      "version": 1,
+      "fields": [],
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:09:36.127Z",
+      "updatedAtUtc": "2026-12-15T09:09:36.127Z"
+    }
+  ],
+  "sheets": [
+    {
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "formId": "form-team",
+      "ownerUserId": "demo-user",
+      "id": "sheet-team",
+      "name": "Team members",
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "workbookId": "workbook-demo",
+      "updatedByUserId": "demo-user"
+    },
+    {
+      "id": "839442e0-8e73-4531-a20c-f86e2370fb27",
+      "workbookId": "workbook-demo",
+      "formId": "form-team",
+      "name": "Team member details sheet 2",
+      "ownerUserId": "demo-user",
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:09:21.224Z",
+      "updatedAtUtc": "2026-12-15T09:09:21.224Z"
+    },
+    {
+      "id": "89c6af24-1ba9-4e12-8800-9416bcd68e14",
+      "workbookId": "workbook-demo",
+      "formId": "8fffe217-b41e-4ebf-a0aa-4b92df3ec7e4",
+      "name": "Sheet 3",
+      "ownerUserId": "demo-user",
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:09:36.180Z",
+      "updatedAtUtc": "2026-12-15T09:09:36.180Z"
+    }
+  ],
+  "globalDropdowns": [
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "name": "Teams",
+      "createdByUserId": "demo-user",
+      "id": "dropdown-teams",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "name": "Statuses",
+      "createdByUserId": "demo-user",
+      "id": "dropdown-status",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    }
+  ],
+  "userFormSettings": [
+    {
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "userId": "demo-user",
+      "formId": "form-team",
+      "layout": {
+        "density": "comfortable",
+        "order": [
+          "field-name",
+          "field-email",
+          "field-team",
+          "field-status",
+          "field-revenue"
+        ]
+      },
+      "id": "form-settings-demo",
+      "settings": {
+        "showProgress": false
+      },
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user"
+    },
+    {
+      "id": "4d7bb769-b71a-4b71-a13c-aa49a06ccd50",
+      "formId": "8fffe217-b41e-4ebf-a0aa-4b92df3ec7e4",
+      "userId": "demo-user",
+      "layout": {
+        "fieldOrder": []
+      },
+      "settings": {},
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:09:36.164Z",
+      "updatedAtUtc": "2026-12-15T09:09:36.164Z"
+    }
+  ],
+  "userSheetSettings": [
+    {
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "userId": "demo-user",
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "sheetId": "sheet-team",
+      "layout": {
+        "columnOrder": [
+          "name",
+          "email",
+          "team",
+          "status",
+          "revenue"
+        ]
+      },
+      "id": "sheet-settings-demo",
+      "settings": {
+        "sortable": true,
+        "pinning": true,
+        "selection": true,
+        "searchable": true,
+        "columnFiltering": true,
+        "pagination": {
+          "pageSize": 10,
+          "pageSizes": [
+            10,
+            25,
+            50
+          ]
+        },
+        "grouping": false
+      },
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user"
+    },
+    {
+      "id": "d7a47c85-fb43-481b-bdd5-73d3085e328b",
+      "sheetId": "839442e0-8e73-4531-a20c-f86e2370fb27",
+      "userId": "demo-user",
+      "layout": {
+        "columnOrder": []
+      },
+      "settings": {
+        "searchable": true,
+        "sortable": true,
+        "columnFiltering": true,
+        "selection": true,
+        "pinning": true,
+        "grouping": false,
+        "pagination": {
+          "pageSize": 10,
+          "pageSizes": [
+            10,
+            25,
+            50
+          ]
+        }
+      },
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:09:21.279Z",
+      "updatedAtUtc": "2026-12-15T09:09:21.279Z"
+    },
+    {
+      "id": "6a09cac1-cd8e-4432-904b-be2e8a2785dc",
+      "sheetId": "89c6af24-1ba9-4e12-8800-9416bcd68e14",
+      "userId": "demo-user",
+      "layout": {
+        "columnOrder": []
+      },
+      "settings": {
+        "searchable": true,
+        "sortable": true,
+        "columnFiltering": true,
+        "selection": true,
+        "pinning": true,
+        "grouping": false,
+        "pagination": {
+          "pageSize": 10,
+          "pageSizes": [
+            10,
+            25,
+            50
+          ]
+        }
+      },
+      "createdByUserId": "demo-user",
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T09:09:36.196Z",
+      "updatedAtUtc": "2026-12-15T09:09:36.196Z"
+    }
+  ],
+  "sheetRows": [
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "values": {
+        "team": "platform",
+        "status": "active",
+        "email": "avery.chen@example.com",
+        "name": "Avery Chen2",
+        "revenue": 8420
+      },
+      "sheetId": "sheet-team",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "values": {
+        "team": "design",
+        "status": "active",
+        "email": "maya.patel@example.com",
+        "name": "Maya Patel",
+        "revenue": 5579
+      },
+      "sheetId": "sheet-team",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "values": {
+        "team": "operations",
+        "status": "review",
+        "email": "noah.kim@example.com",
+        "name": "Noah Kim",
+        "revenue": 6958
+      },
+      "sheetId": "sheet-team",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "values": {
+        "team": "platform",
+        "status": "on-leave",
+        "email": "sofia.garcia@example.com",
+        "name": "Sofia Garcia",
+        "revenue": 8837
+      },
+      "sheetId": "sheet-team",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "updatedByUserId": "demo-user",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "createdByUserId": "demo-user",
+      "values": {
+        "team": "design",
+        "status": "active",
+        "email": "leo.martin@example.com",
+        "name": "Leo Martin",
+        "revenue": 9716
+      },
+      "sheetId": "sheet-team",
+      "updatedAtUtc": "2026-12-15T00:00:00Z"
+    }
+  ],
+  "globalDropdownOptions": [
+    {
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "updatedByUserId": "demo-user",
+      "sortOrder": 0,
+      "isActive": true,
+      "value": "platform",
+      "createdByUserId": "demo-user",
+      "globalDropdownId": "dropdown-teams",
+      "id": "dropdown-teams-1",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "label": "Platform"
+    },
+    {
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "updatedByUserId": "demo-user",
+      "sortOrder": 1,
+      "isActive": true,
+      "value": "design",
+      "createdByUserId": "demo-user",
+      "globalDropdownId": "dropdown-teams",
+      "id": "dropdown-teams-2",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "label": "Design"
+    },
+    {
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "updatedByUserId": "demo-user",
+      "sortOrder": 2,
+      "isActive": true,
+      "value": "operations",
+      "createdByUserId": "demo-user",
+      "globalDropdownId": "dropdown-teams",
+      "id": "dropdown-teams-3",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "label": "Operations"
+    },
+    {
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "updatedByUserId": "demo-user",
+      "sortOrder": 0,
+      "isActive": true,
+      "value": "active",
+      "createdByUserId": "demo-user",
+      "globalDropdownId": "dropdown-status",
+      "id": "dropdown-status-1",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "label": "Active"
+    },
+    {
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "updatedByUserId": "demo-user",
+      "sortOrder": 1,
+      "isActive": true,
+      "value": "review",
+      "createdByUserId": "demo-user",
+      "globalDropdownId": "dropdown-status",
+      "id": "dropdown-status-2",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "label": "Review"
+    },
+    {
+      "updatedAtUtc": "2026-12-15T00:00:00Z",
+      "updatedByUserId": "demo-user",
+      "sortOrder": 2,
+      "isActive": true,
+      "value": "on-leave",
+      "createdByUserId": "demo-user",
+      "globalDropdownId": "dropdown-status",
+      "id": "dropdown-status-3",
+      "createdAtUtc": "2026-12-15T00:00:00Z",
+      "label": "On leave"
+    }
+  ]
+}

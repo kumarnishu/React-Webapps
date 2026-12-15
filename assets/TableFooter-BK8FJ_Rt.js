@@ -1,1 +1,0 @@
-import{D as e,I as t,S as n,j as r,o as i}from"./index-DofKxayn.js";var a=t(),o=`TableFooter`,s=`Platform UI table footer grouping summary rows.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsx)(n,{children:(0,a.jsx)(i,{children:(0,a.jsx)(e,{colSpan:2,children:`Total: 2 components`})})})})}export{c as default,s as description,o as title};

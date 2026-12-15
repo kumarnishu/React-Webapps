@@ -1,1 +1,0 @@
-import{F as e,I as t,t as n,v as r}from"./index-DofKxayn.js";var i=t(),a=`ListItemText`,o=`Platform UI primary and secondary text block for list items.`;function s(){return(0,i.jsx)(e,{children:(0,i.jsx)(n,{children:(0,i.jsx)(r,{primary:`Platform UI`,secondary:`Shared component library`})})})}export{s as default,o as description,a as title};
