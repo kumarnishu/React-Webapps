@@ -1,0 +1,1 @@
+import{N as e,P as t,b as n,mt as r,vt as i}from"./index-DY0XM97D.js";var a=i(),o=`TableHead`,s=`Platform UI table header grouping column headings.`;function c(){return(0,a.jsx)(n,{children:(0,a.jsx)(e,{children:(0,a.jsxs)(r,{children:[(0,a.jsx)(t,{children:`Component`}),(0,a.jsx)(t,{children:`Status`})]})})})}export{c as default,s as description,o as title};

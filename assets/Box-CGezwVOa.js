@@ -1,0 +1,1 @@
+import{ft as e,vt as t}from"./index-DY0XM97D.js";var n=t(),r=`Box`,i=`Platform UI Box with platform tone, surface variant, and fullWidth props.`;function a(){return(0,n.jsx)(e,{tone:`primary`,variant:`outline`,sx:{p:2,borderRadius:2},children:`Themed Box surface`})}export{a as default,i as description,r as title};
