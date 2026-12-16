@@ -1,0 +1,1 @@
+import{a as e,g as t,i as n,q as r,vt as i}from"./index-DZgKVnEt.js";var a=i(),o=`TableFooter`,s=`Platform UI table footer grouping summary rows.`;function c(){return(0,a.jsx)(n,{children:(0,a.jsx)(e,{children:(0,a.jsx)(t,{children:(0,a.jsx)(r,{colSpan:2,children:`Total: 2 components`})})})})}export{c as default,s as description,o as title};

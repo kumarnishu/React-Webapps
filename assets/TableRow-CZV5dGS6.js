@@ -1,0 +1,1 @@
+import{b as e,g as t,i as n,q as r,vt as i}from"./index-DZgKVnEt.js";var a=i(),o=`TableRow`,s=`Platform UI table row with hover and selection support.`;function c(){return(0,a.jsx)(n,{hoverable:!0,children:(0,a.jsx)(e,{children:(0,a.jsx)(t,{hover:!0,children:(0,a.jsx)(r,{children:`Hover this row`})})})})}export{c as default,s as description,o as title};
