@@ -1,0 +1,1 @@
+import{b as e,g as t,i as n,q as r,vt as i}from"./index-DZgKVnEt.js";var a=i(),o=`TableBody`,s=`Platform UI table body grouping data rows.`;function c(){return(0,a.jsx)(n,{children:(0,a.jsxs)(e,{children:[(0,a.jsx)(t,{children:(0,a.jsx)(r,{children:`First row`})}),(0,a.jsx)(t,{children:(0,a.jsx)(r,{children:`Second row`})})]})})}export{c as default,s as description,o as title};

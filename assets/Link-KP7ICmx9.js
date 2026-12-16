@@ -1,0 +1,1 @@
+import{s as e,vt as t}from"./index-DZgKVnEt.js";var n=t(),r=`Link`,i=`Platform UI Link wrapper with underline and safe external-link props.`;function a(){return(0,n.jsx)(e,{href:`https://mui.com/material-ui/`,target:`_blank`,externalIcon:!0,children:`Open Platform UI`})}export{a as default,i as description,r as title};
