@@ -1,0 +1,1 @@
+import{ht as e,i as t,vt as n,x as r}from"./index-D2LmCSww.js";var i=n(),a=`ListItemText`,o=`Platform UI primary and secondary text block for list items.`;function s(){return(0,i.jsx)(e,{children:(0,i.jsx)(r,{children:(0,i.jsx)(t,{primary:`Platform UI`,secondary:`Shared component library`})})})}export{s as default,o as description,a as title};
