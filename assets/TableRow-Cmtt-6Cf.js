@@ -1,0 +1,1 @@
+import{K as e,_ as t,h as n,s as r,vt as i}from"./index-DMx-4feN.js";var a=i(),o=`TableRow`,s=`Platform UI table row with hover and selection support.`;function c(){return(0,a.jsx)(r,{hoverable:!0,children:(0,a.jsx)(t,{children:(0,a.jsx)(e,{hover:!0,children:(0,a.jsx)(n,{children:`Hover this row`})})})})}export{c as default,s as description,o as title};

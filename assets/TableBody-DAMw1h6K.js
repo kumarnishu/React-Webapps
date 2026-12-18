@@ -1,0 +1,1 @@
+import{K as e,_ as t,h as n,s as r,vt as i}from"./index-DMx-4feN.js";var a=i(),o=`TableBody`,s=`Platform UI table body grouping data rows.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsxs)(t,{children:[(0,a.jsx)(e,{children:(0,a.jsx)(n,{children:`First row`})}),(0,a.jsx)(e,{children:(0,a.jsx)(n,{children:`Second row`})})]})})}export{c as default,s as description,o as title};

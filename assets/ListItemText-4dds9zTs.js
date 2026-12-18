@@ -1,0 +1,1 @@
+import{S as e,o as t,pt as n,vt as r}from"./index-DMx-4feN.js";var i=r(),a=`ListItemText`,o=`Platform UI primary and secondary text block for list items.`;function s(){return(0,i.jsx)(e,{children:(0,i.jsx)(t,{children:(0,i.jsx)(n,{primary:`Platform UI`,secondary:`Shared component library`})})})}export{s as default,o as description,a as title};

@@ -1,0 +1,1 @@
+import{K as e,_ as t,g as n,h as r,s as i,vt as a}from"./index-DMx-4feN.js";var o=a(),s=`TableContainer`,c=`Platform UI container adding horizontal scrolling around a table.`;function l(){return(0,o.jsx)(n,{children:(0,o.jsx)(i,{children:(0,o.jsx)(t,{children:(0,o.jsx)(e,{children:(0,o.jsx)(r,{children:`Contained table`})})})})})}export{l as default,c as description,s as title};

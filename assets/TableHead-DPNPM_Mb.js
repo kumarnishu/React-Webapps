@@ -1,0 +1,1 @@
+import{K as e,h as t,q as n,s as r,vt as i}from"./index-DMx-4feN.js";var a=i(),o=`TableHead`,s=`Platform UI table header grouping column headings.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsx)(n,{children:(0,a.jsxs)(e,{children:[(0,a.jsx)(t,{children:`Component`}),(0,a.jsx)(t,{children:`Status`})]})})})}export{c as default,s as description,o as title};

@@ -1,0 +1,1 @@
+import{H as e,ht as t,vt as n,x as r}from"./index-DMx-4feN.js";var i=n(),a=`Divider`,o=`Platform UI divider for separating related content.`;function s(){return(0,i.jsxs)(e,{spacing:2,children:[(0,i.jsx)(t,{children:`First section`}),(0,i.jsx)(r,{}),(0,i.jsx)(t,{children:`Second section`})]})}export{s as default,o as description,a as title};

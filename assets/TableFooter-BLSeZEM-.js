@@ -1,0 +1,1 @@
+import{K as e,h as t,r as n,s as r,vt as i}from"./index-DMx-4feN.js";var a=i(),o=`TableFooter`,s=`Platform UI table footer grouping summary rows.`;function c(){return(0,a.jsx)(r,{children:(0,a.jsx)(n,{children:(0,a.jsx)(e,{children:(0,a.jsx)(t,{colSpan:2,children:`Total: 2 components`})})})})}export{c as default,s as description,o as title};
